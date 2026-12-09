@@ -3,3 +3,5 @@ Student Name: Nishant Kumar
 Roll Number: 1DT24CG027
 Department: Computer Science and Design
 Semester: 5
+Attendance: 85%
+Result: PASS
