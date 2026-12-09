@@ -37,8 +37,7 @@ pipeline {
                     copy /Y app.py release\\app.py
                     copy /Y requirements.txt release\\requirements.txt
                 '''
-                archiveArtifacts artifacts: 'release/**',
-                                 fingerprint: true
+                archiveArtifacts artifacts: 'release/**', fingerprint: true
             }
         }
     }
